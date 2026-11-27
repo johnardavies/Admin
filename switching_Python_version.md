@@ -33,6 +33,9 @@ eval "$(pyenv init - zsh)"
 
 **How to create a Python version for a virtual environment**:
 
-```1. Set the Python version for the folder with the virtual environment```\
+```1. Set the Python version for the folder with the virtual environment using local```\
 ```2. Create the virtual environment```\
 ```3. Activate and check the Python version```\
+
+**Use the Pyenv selected version of Python to create the virtual environment**\
+```$(pyenv which python) -m venv python_ver_env```

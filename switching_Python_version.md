@@ -2,15 +2,15 @@
 ## This covers working with [pyenv](https://github.com/pyenv/pyenv)
 
 
-**Check the Python version**\
+**Check the Python version**
 
 ```python --version```
 
-**List versions of Python that are available**\
+**List versions of Python that are available**
 
 ```pyenv versions```
 
-**Check which Python version is being pointed at**\
+**Check which Python version is being pointed at**
 
 ```pyenv which python```
 
@@ -23,11 +23,11 @@ export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init - zsh)"
 ```
 
-**Setting the Python version for a folder**\
+**Setting the Python version for a folder**
 
 ```local 3.11 ```
 
-**Setting a Python version for the shell**\
+**Setting a Python version for the shell**
 
 ```shell 3.14 ```   
 
@@ -35,7 +35,8 @@ eval "$(pyenv init - zsh)"
 
 ```1. Set the Python version for the folder with the virtual environment using local```\
 ```2. Create the virtual environment```\
-```3. Activate and check the Python version```\
+```3. Activate and check the Python version```
 
-**Use the Pyenv selected version of Python to create the virtual environment**\
+**Use the Pyenv selected version of Python to create the virtual environment**
+
 ```$(pyenv which python) -m venv python_ver_env```

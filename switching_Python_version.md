@@ -25,11 +25,11 @@ eval "$(pyenv init - zsh)"
 
 **Setting the Python version for a folder**
 
-```local 3.11 ```
+```pyenv local 3.11 ```
 
 **Setting a Python version for the shell**
 
-```shell 3.14 ```   
+```pyenv shell 3.14 ```   
 
 **How to create a Python version for a virtual environment**:
 
